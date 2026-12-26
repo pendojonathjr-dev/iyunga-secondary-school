@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="sw">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sajili Mwanafunzi Mpya</title>
+    <!-- Kuunganisha na faili la CSS la nje -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Kitufe cha Home upande wa juu kushoto -->
+    <a href="index.html" class="home-btn">🏠 Home</a>
+
+    <div class="form-container">
+        <h2>Usajili wa Mwanafunzi Mpya</h2>
+        <form id="studentForm">
+            
+            <!-- Namba ya Usajili -->
+            <div class="form-group">
+                <label for="student_id">Namba ya Usajili (Admission ID)</label>
+                <input type="text" id="student_id" name="student_id" placeholder="Mfano: REG/2026/001" required>
+            </div>
+
+            <!-- Jina Kamili -->
+            <div class="form-group">
+                <label for="name">Jina Kamili (Full Name)</label>
+                <input type="text" id="name" name="name" placeholder="Ingiza jina kamili la mwanafunzi" required>
+            </div>
+
+            <!-- Tarehe ya Kuzaliwa -->
+            <div class="form-group">
+                <label for="dob">Tarehe ya Kuzaliwa (Date of Birth)</label>
+                <input type="date" id="dob" name="dob" required>
+            </div>
+
+            <!-- Jinsia -->
+            <div class="form-group">
+                <label>Jinsia (Gender)</label>
+                <div class="gender-group">
+                    <label><input type="radio" name="gender" value="Mwanaume" required> Mwanaume</label>
+                    <label><input type="radio" name="gender" value="Mwanamke" required> Mwanamke</label>
+                </div>
+            </div>
+
+            <!-- Darasa -->
+            <div class="form-group">
+                <label for="class">Darasa (Class)</label>
+                <select id="class" name="class" required>
+                    <option value="" disabled selected>Chagua Darasa</option>
+                    <option value="Form 1">Form 1</option>
+                    <option value="Form 2">Form 2</option>
+                    <option value="Form 3">Form 3</option>
+                    <option value="Form 4">Form 4</option>
+                </select>
+            </div>
+
+            <!-- Namba ya Simu -->
+            <div class="form-group">
+                <label for="phone">Namba ya Simu (Phone)</label>
+                <input type="tel" id="phone" name="phone" placeholder="Mfano: 0712345678" required>
+            </div>
+
+            <!-- Barua Pepe -->
+            <div class="form-group">
+                <label for="email">Barua Pepe (Email)</label>
+                <input type="email" id="email" name="email" placeholder="Mfano: mwanafunzi@email.com">
+            </div>
+
+            <!-- Kitufe cha Kutuma -->
+            <button type="submit" class="submit-btn">SUBMIT</button>
+
+        </form>
+    </div>
+
+    <!-- Script ya JavaScript kwa ajili ya JSON -->
+    <script>
+        document.getElementById('studentForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            const formData = new FormData(this);
+            const object = {};
+            
+            formData.forEach((value, key) => {
+                object[key] = value;
+            });
+
+            const jsonOutput = JSON.stringify(object);
+            console.log("Data za JSON zilizoandaliwa:", jsonOutput);
+            alert("Mwanafunzi amesajiliwa! Data ziko tayari kwenye mfumo wa JSON (Angalia Console).");
+        });
+    </script>
+
+</body>
+</html>
+
+</body>
+</html>

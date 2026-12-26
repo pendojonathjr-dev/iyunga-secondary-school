@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iyunga Technical School - Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Kichwa cha Habari na Menu -->
+    <header>
+        <h1>WELCOME  AT IYUNGA  TECHNICAL SECONDARY  SCHOOL</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about our school.html">about our school</a></li>
+                <li><a href="more descriptions.html">More descriptions</a></li>
+                <li><a href="options.html">Options</a></li>
+                <li><a href="contact Us.html">Contact Us</a></li> 
+
+                <li><a href="Create-Students.html">Create-Students</a></li>
+                <li><a href="View-Students.html">View-students</a></li>
+            
+
+            </ul>
+        </nav>
+        <div class="hero-image"></div>
+        <img src="image.png" alt="website image>"
+        
+    </header>
+
+    <!-- Tangazo Linalotembea -->
+    <div class="marquee">
+        <span>WARMLY WELCOME AT IYUNGA TECHNICAL SECONDARY SCHOOL "EDUCATION FOR EXCELLENCE" (MBEYA - TANZANIA)</span>
+     </div>
+
+    <!-- Picha ya Shule (Hero Banner) -->
+    <section class="hero-banner">
+        <div class="banner-overlay">
+            <h2>IYUNGA TECHNICAL SCHOOL FOR EXCELLENCE</h2>
+            <p>Welcome to the official portal of Iyunga Technical Secondary School. Elevating education through science and technology.</p>
+        </div>
+    </section>
+
+    <!-- Sehemu Kuu (Login na Contacts) -->
+    <div class="main-container">
+        
+        <!-- Fomu ya Kuingia (Login) -->
+        <section class="login-section">
+            <h2>PORTAL LOGIN</h2>
+            <!-- JavaScript hii hapa chini inampeleka mtu kwenye dashboard akibonyeza login -->
+            <form onsubmit="event.preventDefault(); window.location.href='dashboard.html';">
+                <div class="input-group">
+                    <label>USERNAME</label>
+                    <input type="text" placeholder="Enter username" required>
+                </div>
+                <div class="input-group">
+                    <label>PASSWORD</label>
+                    <input type="password" placeholder="Enter password" required>
+                </div>
+                
+                <div class="login-options">
+                    <label class="remember-me">
+                        <input type="checkbox"> Remember me
+                    </label>
+                    <a href="#" class="forgot-pass">Forgot Password?</a>
+                </div>
+
+                <button type="submit" class="btn-login">LOGIN</button>
+            </form>
+        </section>
+
+        <!-- Sehemu ya Mawasiliano -->
+        <section id="contacts-section">
+            <h2>Contact Us</h2>
+            <p><strong>Email:</strong> <a href="mailto:info@iyungatechnical.ac.tz">info@iyungatechnical.ac.tz</a></p>
+            <p><strong>Simu:</strong> <a href="tel:+255123456789">+255 123 456 789</a></p>
+            <p><strong>Location:</strong> Iyunga, Mbeya, Tanzania</p>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy;Developed by Pendo Jonathani September 2026 | IPT Website</p>
+    </footer>
+
+</body>
+</html>

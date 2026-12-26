@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iyunga Tech - Maelezo Zaidi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <li><a href="index.html" class="active">Home</a></li>
+
+    <!-- Kichwa cha Ukurasa -->
+    <header>
+        <section class="hero-banner"><h1>Iyunga Technical Secondary School</h1>
+            <p>Taarifa Muhimu za Shule na Uandikishaji</p>
+            <a href="index.html" class="back-btn">&larr; Rudi Nyumbani</a>
+        </section>
+        
+    </header>
+
+    <main class="more-container">
+
+        <!-- FREMU YA 1: FOMU YA UANDIKISHAJI (Administration Form) -->
+        <section class="fremu-card">
+            <div class="fremu-icon">📝</div>
+            <h2>Fomu ya Uandikishaji (Admission & Registration Form)</h2>
+            <p class="fremu-picha-badala">[ Picha ya Nembo ya Shule / Jengo la Utawala ]</p>
+            <form class="admin-form" action="#" method="POST">
+                <div class="form-group">
+                    <label for="fullname">Majina Kamili ya Mwanafunzi:</label>
+                    <input type="text" id="fullname" name="fullname" placeholder="Mfano: Juma Amos Mwakasege" required>
+                </div>
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="gender">Jinsia:</label>
+                        <select id="gender" name="gender" required>
+                            <option value="">Chagua Jinsia</option>
+                            <option value="Wavulana">Mvulana</option>
+                            <option value="Wasichana">Msichana</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="fani">Fani ya Ufundi iliyochaguliwa:</label>
+                        <select id="fani" name="fani" required>
+                            <option value="">Chagua Fani</option>
+                            <option value="Civil">Civil Engineering</option>
+                            <option value="Electrical">Electrical Engineering</option>
+                            <option value="Mechanical">Mechanical Engineering</option>
+                            <option value="Electronics">Electronics</option>
+                            <option value="Architecture">Architectural Draughting</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="parent">Jina la Mzazi/Mlezi na Namba ya Simu:</label>
+                    <input type="text" id="parent" name="parent" placeholder="Mfano: Amos Mwakasege - 0712345678" required>
+                </div>
+
+                <button type="submit" class="submit-btn">Tuma Maombi ya Usajili</button>
+            </form>
+        </section>
+
+        <!-- FREMU YA 2: SHERIA ZA SHULE (School Laws / Rules) -->
+        <section class="fremu-card">
+            <div class="fremu-icon">📜</div>
+            <h2>Sheria na Kanuni za Shule (School Rules & Laws)</h2>
+            <p class="fremu-picha-badala">[ Picha ya Vibao vya Sheria au Wanafunzi Kwenye Gwaride la Asubuhi ]</p>
+            <p>Ili kudumisha nidhamu na kiwango cha juu cha kitaaluma, kila mwanafunzi wa Iyunga Tech anapaswa kuzingatia sheria zifuatazo:</p>
+            <ul class="rules-list">
+                <li><strong>Nidhamu na Mahudhurio:</strong> Mwanafunzi lazima awahi kwenye vipindi, gwaride la asubuhi (assembly), na shughuli zote za vitendo (workshops) kwa wakati.</li>
+                <li><strong>Mavazi Rasmi:</strong> Ni marufuku kuvaa nguo za nyumbani (nyumbani) au kurekebisha sare ya shule kinyume na taratibu zilizowekwa.</li>
+                <li><strong>Vifaa vya Kielektroniki:</strong> Simu za mkononi na vifaa vingine vya kielektroniki visivyoruhusiwa vimepigwa marufuku kabisa kwa wanafunzi wa kidato cha 1-4.</li>
+                <li><strong>Utunzaji wa Vifaa:</strong> Vifaa vyote vya karakana (workshops) na maabara lazima vitunzwe. Uharibifu wowote wa makusudi utagharimiwa na mwanafunzi.</li>
+                <li><strong>Kujihusisha na Ghasia:</strong> Kupigana, wizi, utoro, na matumizi ya dawa za kulevya zitasababisha mwanafunzi kufukuzwa shule mara moja.</li>
+            </ul>
+        </section>
+
+        <!-- FREMU YA 3: SARE ZA SHULE (School Uniforms) -->
+        <section class="fremu-card">
+            <div class="fremu-icon">👕</div>
+            <h2>Sare za Shule (School Uniforms)</h2>
+            
+            <div class="uniform-container">
+                <!-- Sare za Wavulana -->
+                <div class="uniform-box">
+                    <h3>Sare za Wavulana (Boys)</h3>
+                    <p class="fremu-picha-badala">[ Picha ya Mfano wa Sare ya Wavulana wa Iyunga ]</p>
+                    <ul>
+                        <li><strong>Darasani:</strong> Shati jeupe la mikono mifupi, suruali ndefu ya rangi ya kijani kibichi (dark green), mkanda mweusi, na viatu vyeusi vya ngozi.</li>
+                        <li><strong>Karakana (Workshop):</strong> Overoli (Overall) au khanga maalum ya kazi ya rangi ya bluu/kijani kulingana na fani.</li>
+                        <li><strong>Michezo:</strong> T-shati ya shule na kaptula ya michezo.</li>
+                    </ul>
+                </div>
+
+                <!-- Sare za Wasichana -->
+                <div class="uniform-box">
+                    <h3>Sare za Wasichana (Girls)</h3>
+                    <p class="fremu-picha-badala">[ Picha ya Mfano wa Sare ya Wasichana wa Iyunga ]</p>
+                    <ul>
+                        <li><strong>Darasani:</strong> Shati jeupe la mikono mifupi, sketi ndefu ya doti au marinda ya rangi ya kijani kibichi (dark green) inayofika chini ya magoti, na viatu vyeusi vya ngozi.</li>
+                        <li><strong>Karakana (Workshop):</strong> Overoli au koti maalum la maabara (Lab coat) na suruali maalum kwa ajili ya usalama wa kazi za mikono.</li>
+                        <li><strong>Michezo:</strong> Jezi au t-shati ya shule na suruali ya michezo (tracksuit).</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- FREMU YA 4: RATIBA NA MUHULA WA MASOMO (Academic Year Terms) -->
+        <section class="fremu-card">
+            <div class="fremu-icon">📅</div>
+            <h2>Muhula wa Masomo (Academic Year Terms)</h2>
+            <p class="fremu-picha-badala">[ Picha ya Kalenda ya Shule au Wanafunzi Wakiwa Kwenye Mtihani ]</p>
+            <p>Mwaka wa masomo katika shule ya ufundi Iyunga umegawanyika katika mihula miwili mikuu:</p>
+            
+            <div class="terms-container">
+                <div class="term-block">
+                    <h3>Muhula wa Kwanza (Term 1)</h3>
+                    <p><strong>Muda:</strong> Januari hadi Juni</p>
+                    <p>Muhula huu unajikita katika kuanza kwa masomo mapya, mafunzo ya awali ya karakana, na kuhitimishwa kwa Mitihani ya Katikati ya Mwaka (Mid-Term exams).</p>
+                </div>
+                <div class="term-block">
+                    <h3>Muhula wa Pili (Term 2)</h3>
+                    <p><strong>Muda:</strong> Julai hadi Desemba</p>
+                    <p>Muhula huu unajumuisha mitihani mikuu ya kitaifa (Necta), maonyesho ya kazi za mikono na ubunifu wa ufundi, pamoja na likizo ya mwisho wa mwaka.</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="more-footer">
+        <p>&copy;developed by Pendo Jonathani September 2026 Iyunga Technical Secondary School. Tovuti Imetengenezwa kwa Elimu.</p>
+    </footer>
+
+</body>
+</html>

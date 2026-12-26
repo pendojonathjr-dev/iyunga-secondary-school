@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iyunga Tech - Mawasiliano</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <li><a href="index.html" class="active">Home</a></li>
+
+    <!-- Kichwa cha Ukurasa -->
+    <header class="contacts-header">
+        <h1>IYUNGA TECHNICAL SECONDARY SCHOOL</h1>
+        <p>Wasiliana Nasi - Tunafurahi Kukusaidia kila Wakati</p>
+        <div class="nav-links">
+            <a href="index.html" class="nav-btn">Nyumbani</a>
+            <a href="more.html" class="nav-btn">Maelezo Zaidi</a>
+        </div>
+    </header>
+
+    <main class="contacts-container">
+
+        <!-- SAFARI YA KWANZA: MAELEZO YA MAWASILIANO NA SAA ZA KAZI -->
+        <div class="contacts-grid">
+            
+            <!-- FREMU: Taarifa za Ofisi -->
+            <section class="fremu-card layout-info">
+                <h2>OFFICIAL COMMUNICATION CHANNELS</h2>
+                
+                <div class="contact-item">
+                    <span class="icon">📞</span>
+                    <div>
+                        <strong>Namba za Simu (Ofisi):</strong>
+                        <p>Mkuu wa Shule (Headmaster): +255 754 171 013</p>
+                        <p>Makamu Mkuu wa Shule: +255 713 878 839</p>
+                        <p>Ofisi ya Taaluma: +255 767 664 795</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <span class="icon">📧</span>
+                    <div>
+                        <strong>Barua Pepe (Email):</strong>
+                        <p>info@iyungatech.ac.tz</p>
+                        <p>iyungatechnical@yahoo.com</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <span class="icon">📬</span>
+                    <div>
+                        <strong>Anuani ya Posta:</strong>
+                        <p>Mkuu wa Shule,<br>Iyunga Technical Secondary School,<br>S.L.P. 17, Mbeya, Tanzania.</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <span class="icon">⏱</span>
+                    <div>
+                        <strong>Saa za Kazi Ofisini:</strong>
+                        <p>Jumatatu - Ijumaa: Saa 1:30 Asubuhi - Saa 9:30 Alasiri</p>
+                        <p>Jumamosi & Jumapili: Ofisi Zimefungwa</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- FREMU: Fomu ya Kutuma Ujumbe (Contact Form) -->
+            <section class="fremu-card">
+                <h2>SEND US A QUICK MESSAGE</h2>
+                <p>Jaza fomu hii hapa chini ili kutuma ujumbe, swali au maoni kwenda utawala wa shule.</p>
+                
+                <form class="contact-form" action="#" method="POST">
+                    <div class="form-group">
+                        <label for="name">Jina Lako Kamili:</label>
+                        <input type="text" id="name" name="name" placeholder="Mfano: John Doe" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Barua Pepe Yako:</label>
+                        <input type="email" id="email" name="email" placeholder="Mfano: johndoe@gmail.com" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Namba ya Simu:</label>
+                        <input type="tel" id="phone" name="phone" placeholder="Mfano: 0712345678" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Mada ya Ujumbe (Subject):</label>
+                        <select id="subject" name="subject" required>
+                            <option value="">-- Chagua Mada --</option>
+                            <option value="usajili">Masuala ya Usajili / Fomu</option>
+                            <option value="ada">Malipo ya Ada na Michango</option>
+                            <option value="taaluma">Masuala ya Taaluma & Karakana</option>
+                            <option value="mengineyo">Mengineyo</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Ujumbe Wako:</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Andika ujumbe wako hapa..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-btn">Tuma Ujumbe Sasa</button>
+                </form>
+            </section>
+
+        </div>
+
+        <!-- FREMU YA CHINI: RAMANI YA SHULE (Google Maps) -->
+        <section class="fremu-card map-section">
+            <h2>PHYSICAL LOCATION OF IYUNGA TECHNICAL SCHOOL</h2>
+            <p>Iyunga Technical Secondary School ipo Jiji la Mbeya, kando ya barabara kuu kuelekea Tunduma (Iyunga Area).</p>
+            
+            <!-- Ramani ya Google (Placeholder ya iframe - Unaweza kuweka msimbo halisi wa Google Maps hapa) -->
+            <div class="map-container">
+                <iframe 
+                    src="https://google.com" 
+                    width="100%" 
+                    height="350" 
+                    style="border:0; border-radius: 8px;" 
+                    allowfullscreen="" 
+                    loading="lazy">
+                </iframe>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Sehemu ya Chini (Footer) -->
+    <footer class="contacts-footer">
+        <p>&copy;Developed by Pendo Jonathani September 2026 Iyunga Technical Secondary School. Haki zote zimehifadhiwa.</p>
+    </footer>
+
+</body>
+</html>
